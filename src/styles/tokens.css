@@ -1,0 +1,52 @@
+:root {
+  /* Fonts */
+  --font-sans: 'Rethink Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', sans-serif;
+  --font-serif-masthead: 'Playfair Display', Georgia, 'Times New Roman', serif;
+
+  /* Core Palette */
+  --color-bg: #ffffff;
+  --color-surface: #f6f6f6;
+  --color-surface-hover: #eeeeee;
+  --color-tint-pink: #fdf2f3;
+  --color-tint-red-soft: #fff1f1;
+  --color-tint-peach: #f5e6d7;
+  --color-dark-showcase: #141414;
+
+  /* Brand & Status Accents */
+  --color-accent: #e21b22;
+  --color-accent-deep: #d32f2f;
+  --color-accent-hover: #c5161c;
+  --color-live-refresh: #198754;
+
+  /* Text Hierarchy */
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #595959;
+  --color-text-muted: #666666;
+  --color-text-community: #2a2727;
+  --color-text-disabled: #cdcbcb;
+
+  /* Borders & Dividers */
+  --color-border-light: #ececec;
+  --color-border-mid: #cccccc;
+  --color-border-dotted: #1a1a1a;
+
+  /* Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 37px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-dropdown: 0 5px 25px rgba(26, 26, 26, 0.2);
+  --shadow-search-list: 0 15px 25px rgba(0, 0, 0, 0.2);
+  --shadow-pill: 0 1px 0 #ececec;
+
+  /* Layout */
+  --container-max: 1000px;
+  --gutter-gap: 32px;
+}
+
